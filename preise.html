@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preise – Pocket Campaign</title>
+<meta name="description" content="Pocket Campaign: Die App für Spielleitungen, entwickelt von Dragonspawn Developers.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="images/logo tab.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Pocket Campaign – Startseite">
+  <img class="logo-img" src="images/logo trans.png" width="40" height="40" alt="">
+  <span class="logo-text">Pocket <span class="gold">Campaign</span></span>
+</a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menü</button>
+<nav id="nav" aria-label="Hauptnavigation"><ul><li><a href="index.html">Start</a></li><li><a href="preise.html" aria-current="page">Preise</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="lizenz.html">Lizenz</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav></div></header>
+<main id="inhalt" tabindex="-1"><div class="wrap sec"><h1>Preise</h1><p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<div class="switch" role="group" aria-label="Abrechnungszeitraum">
+<button type="button" class="tog" aria-pressed="true" data-p="monat">Monatlich</button>
+<button type="button" class="tog" aria-pressed="false" data-p="jahr">Jährlich (2 Monate gespart)</button></div>
+<div class="grid2">
+<article class="card"><h2>Free</h2><p class="price">0 €</p><ul class="ticks"><li>Bis zu 2 Kampagnen</li><li>Bis zu 10 Characters</li><li>Session Logs</li></ul>
+<a class="btn alt" href="#konto">Kostenlos registrieren</a></article>
+<article class="card hi" id="premium"><h2>Premium</h2><p class="price"><span id="preis">4,99 €</span> <small id="einheit">pro Monat</small></p>
+<ul class="ticks"><li>Unbegrenzte Kampagnen, Characters und Storylines</li><li>Gruppenprojekte mit anderen SpielleiterInnen</li><li>Prioritätssupport</li></ul>
+<a class="btn" href="#konto">Premium wählen</a></article></div>
+<p class="note">Preise sind Beispielwerte für diese Übung.</p>
+<section id="konto" aria-labelledby="k-h"><h2 id="k-h">Konto &amp; Bestellung (Demo)</h2>
+<form class="form" data-mock="Bestellung abgeschlossen (Demo). Es wurde nichts bezahlt." novalidate>
+<div class="f"><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+<div class="f"><label for="e">E-Mail-Adresse</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+<div class="f"><label for="t">Tarif</label><select id="t" name="tarif"><option>Premium</option><option>Free</option></select></div>
+<div class="f chk"><input id="a" type="checkbox" required><label for="a">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen</a>.</label></div>
+<button class="btn" type="submit">Verbindlich bestellen</button><p class="status" role="status"></p></form></section></div></main>
+<footer class="foot"><div class="wrap"><img class="foot-logo" src="images/logo trans.svg" width="32" height="32" alt=""><p>Pocket Campaign ist ein Produkt von Dragonspawn Developers, Wien.</p><p>© 2026 Dragonspawn Developers · Österreich</p>
+<nav aria-label="Rechtliches"><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="lizenz.html">Lizenz</a></li><li><a href="barrierefreiheit.html">Barrierefreiheit</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav></div></footer>
+<script src="script.js"></script></body></html>
